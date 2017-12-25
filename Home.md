@@ -1,5 +1,7 @@
-# lem
-Lem is the editor/IDE well-tuned for Common Lisp.
+# Lem is the editor/IDE well-tuned for Common Lisp.
+
+[![Build Status](https://travis-ci.org/cxxxr/lem.svg?branch=master)](https://travis-ci.org/cxxxr/lem)
+[![Backers on Open Collective](https://opencollective.com/lem/backers/badge.svg)](#backers) [![Sponsors on Open Collective](https://opencollective.com/lem/sponsors/badge.svg)](#sponsors)
 
 After installing lem, you can start developing in Common Lisp at once. 
 
@@ -7,8 +9,6 @@ You can skip over writing tidy settings or installing many plugins as you do on 
 
 ## Screenshot
 ![Terminal](screenshots/terminal.png)　　
-
-[![Backers on Open Collective](https://opencollective.com/lem/backers/badge.svg)](#backers) [![Sponsors on Open Collective](https://opencollective.com/lem/sponsors/badge.svg)](#sponsors)
 
 ## Requirement
 - [roswell](https://github.com/roswell/roswell)
@@ -43,21 +43,18 @@ You can watch the screencast on Youtube.
 
 [Screencast](https://youtu.be/YkSJ3p7Z9H0)
 
-# Electron version (Beta)
+# Electron version (Experiment)
 Electron version is in the experimental stage.
 
-Please take the following steps and give it a try!
-
-1. install Node.js in advance.
-
-   [Node.js](https://nodejs.org)
-
-
-2. install and run lem(Electron) as follows:
+If you try, please follow below steps.
 
 ```
-$ npm install -g cxxxr/lem
-$ lem-electron
+$ node -v  # check if your nodejs is 8.9.3LTS+.
+v8.9.3
+$ npm -v
+5.5.1
+$ npm install -g cxxxr/lem   # install lem-electron
+$ lem-electron               # Electron version will start
 ```
 
 ![Electron](screenshots/electron.png)　　
@@ -69,6 +66,11 @@ Please change the CL implementation to CCL as follow:
 ```
 $ ros use ccl-bin
 ```
+
+## Contributors
+
+This project exists thanks to all the people who contribute. [[Contribute]](CONTRIBUTING.md).
+<a href="graphs/contributors"><img src="https://opencollective.com/lem/contributors.svg?width=890" /></a>
 
 # License
 [MIT](https://github.com/cxxxr/lem/blob/master/LICENCE)

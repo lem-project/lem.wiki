@@ -11,7 +11,7 @@
 ・英語版の校正はネイティブに依頼する。
 
 ## 開発費用
-・Nは無償。校正料はBountysource [t-cool](https://www.bountysource.com/teams/tcool)から支出する。
+・Nは無償。校正料は、[Bountysource: t-cool](https://www.bountysource.com/teams/tcool)から支出する。
 
 ## 目次
 

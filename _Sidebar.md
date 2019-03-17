@@ -5,3 +5,7 @@
 ## etc
 
 * [[Related Projects]]
+
+## lisp mode
+
+* [[lisp mode]]

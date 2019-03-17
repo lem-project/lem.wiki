@@ -1,4 +1,6 @@
-# how to hack on lem itself
+# How to hack on lem itself
+
+FIXME: English translation
 
 主に二つの方法があります。
 * エディタに直接変更を反映する

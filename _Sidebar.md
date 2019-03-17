@@ -6,3 +6,4 @@
 
 * [[Related Projects]]
 * [[Lisp Mode]]
+* [[How to hack on lem itself]]

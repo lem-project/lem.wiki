@@ -23,6 +23,6 @@ CL-USER> (swank:create-server :dont-close t)
 M-x slime-connect
 ```
 
-==== Notes
+#### Notes
 
 I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can just browse Lem's sources, and hit `C-c C-c` on any definition, to change your Lem's behaviour. No need to start a Swank server and to connect it from the separate Emacs.

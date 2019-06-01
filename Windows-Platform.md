@@ -38,7 +38,7 @@
      winpty ros -Q -s lem-pdcurses -L sbcl-bin -- $USERPROFILE/.roswell/bin/lem-ncurses
      ```
      The screen of Lem editor will be displayed and you can use it like emacs without any settings.  
-     (You can set the alias as follows in such as .bashrc
+     (You can also set the alias as follows in such as .bashrc
      ```
      alias lem='winpty ros -Q -s lem-pdcurses -L sbcl-bin -- $USERPROFILE/.roswell/bin/lem-ncurses'
      ```

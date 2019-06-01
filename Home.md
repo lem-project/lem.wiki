@@ -17,6 +17,7 @@ You can skip over writing tidy settings or installing many plugins as you do on 
 ## Platform
 - Linux
 - MacOS 10.13+ 
+- [[Windows|Windows-Platform]]
 
 ## Installation
 Please install roswell at first.

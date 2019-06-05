@@ -1,6 +1,9 @@
 # Windows Platform
 
 ## lem-pdcurses
+
+![pdcurses](https://github.com/cxxxr/lem/blob/master/screenshots/pdcurses.png)
+
 1. Installation
    1. Setup MSYS2  
       https://www.msys2.org/
@@ -64,4 +67,4 @@
 - https://github.com/pupcraft/lem-opengl
 
 
-(2019-6-1)
+(2019-6-5)

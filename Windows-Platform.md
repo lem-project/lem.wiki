@@ -1,5 +1,3 @@
-# Windows Platform
-
 ## lem-pdcurses
 
 ![pdcurses](https://github.com/cxxxr/lem/blob/master/screenshots/pdcurses.png)

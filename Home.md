@@ -11,8 +11,13 @@ You can skip over writing tidy settings or installing many plugins as you do on 
 ![Terminal](https://github.com/cxxxr/lem/blob/master/screenshots/terminal.png)　　
 
 ## Requirement
+
+The official installation requires:
+
 - [roswell](https://github.com/roswell/roswell)
 - ncurses
+
+You can also use Docker: see https://github.com/40ants/lem-docker
 
 ## Platform
 - Linux

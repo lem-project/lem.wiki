@@ -29,3 +29,7 @@ M-x slime-connect
 #### Notes
 
 I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can just browse Lem's sources, and hit `C-c C-c` on any definition, to change your Lem's behaviour. No need to start a Swank server and to connect it from the separate Emacs.
+
+## Load Lem into Slime
+
+Lem uses an asd file for each of its submodules. So you can't compile the main `lem.asd` and `quickload` it. You need to set `CL_SOURCE_REGISTRY=/path/to/lem//` before starting the repl. Two slashes at the end tell ASDF to search ASD files in subdirectories.

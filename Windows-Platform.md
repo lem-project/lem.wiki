@@ -32,7 +32,7 @@
       Add the extracted directory path to the environment variable PATH.  
       
       (If 'ros' command is not found in 'MSYS2 MinGW 64-bit Shell',  
-      please check environment variable MSYS2_PATH_TYPE .  
+      please check the environment variable MSYS2_PATH_TYPE .  
       https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/ )
       
    6. Setup Roswell

@@ -15,8 +15,8 @@
       ```
       pacman -S winpty
       ```
-      (There is input problem. Please check  
-      https://github.com/cxxxr/lem/issues/453 )
+      **NOTE: There is an input problem. Please check  
+      https://github.com/cxxxr/lem/issues/453 .**
       
    4. Install PDCurses  
       Open 'MSYS2 MinGW 64-bit Shell' from program menu and run the following commands.
@@ -24,16 +24,16 @@
       pacman -S mingw64/mingw-w64-x86_64-pdcurses
       cp -i /mingw64/include/pdcurses.h /mingw64/include/ncurses.h
       ```
-      (There is version problem. Please check  
-      https://github.com/cxxxr/lem/issues/454 )
+      **NOTE: There is a package version problem. Please check  
+      https://github.com/cxxxr/lem/issues/454 .**
       
    5. Install Roswell  
       https://github.com/roswell/roswell/wiki/Installation#windows  
       Add the extracted directory path to the environment variable PATH.  
       
-      (If 'ros' command is not found in 'MSYS2 MinGW 64-bit Shell',  
-      please check the environment variable MSYS2_PATH_TYPE .  
-      https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/ )
+      **NOTE: If 'ros' command is not found in 'MSYS2 MinGW 64-bit Shell',  
+      please check the environment variable MSYS2_PATH_TYPE  
+      https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/ .**
       
    6. Setup Roswell
       ```
@@ -54,6 +54,7 @@
      winpty ros -Q -s lem-pdcurses -L sbcl-bin -- $USERPROFILE/.roswell/bin/lem-ncurses
      ```
      The screen of Lem editor will be displayed and you can use it like emacs without any settings.  
+     
      (You can also set the alias as follows in such as .bashrc
      ```
      alias lem='winpty ros -Q -s lem-pdcurses -L sbcl-bin -- $USERPROFILE/.roswell/bin/lem-ncurses'

@@ -33,3 +33,12 @@ I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can ju
 ## Load Lem into Slime
 
 Lem uses an asd file for each of its submodules. So you can't compile the main `lem.asd` and `quickload` it. You need to set `CL_SOURCE_REGISTRY=/path/to/lem//` before starting the repl. Two slashes at the end tell ASDF to search ASD files in subdirectories.
+
+## Building Lem
+
+    ./bootstrap
+    ./configure
+
+and optionally 
+
+    make install

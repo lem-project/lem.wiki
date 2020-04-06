@@ -70,6 +70,7 @@
 4. Other information
    - (Japanese)
      - https://gist.github.com/Hamayama/deba598ab70f5d5d6952b51f82793473
+     - https://gist.github.com/Hamayama/16268a9d607eaebcc56df907eac97cd2
      - https://gist.github.com/Hamayama/12d5e637fc684e1d7e58e96aad5d0728
 
 
@@ -83,4 +84,4 @@
 ![](https://camo.githubusercontent.com/217962b08494e229ef9f04555f83eec3cff4f89f/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f4a675541444937617843382f302e6a7067)
 
 
-(2019-6-5)(2019-12-9)
+(2019-6-5)(2019-12-9)(2020-4-6)

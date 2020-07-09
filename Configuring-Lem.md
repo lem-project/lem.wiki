@@ -1,6 +1,6 @@
 # How to find which keymap is in action and should be modified?
 
-I didn't found. You can do `M-:` and enter `(lem:current-mode-keymap)`, but it does not show in which package this keymap is defined.
+I didn't find. You can do `M-:` and enter `(lem:current-mode-keymap)`, but it does not show in which package this keymap is defined.
 
 Probably we should add information about keymaps into the output of the `describe-bindings`?
 

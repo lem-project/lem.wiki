@@ -1,3 +1,9 @@
+# How to find which keymap is in action and should be modified?
+
+I didn't found. You can do `M-:` and enter `(lem:current-mode-keymap)`, but it does not show in which package this keymap is defined.
+
+Probably we should add information about keymaps into the output of the `describe-bindings`?
+
 # Defining key bindings
 
 Let's pretend you want to make `C-s C-w` to search a symbol at point. By default, `C-s` turns on `Isearch` minor mode which has it's own keymap. To do what we need, we have to add a `C-w` key to this keymap like that:

@@ -45,9 +45,9 @@
       ```
    8. Install Utility  
       ~~`ros install cxxxr/async-process`~~  
-      Manual installation of async-process is no longer required.  
+      **NOTE: Manual installation of async-process is no longer required.  
       If the old version of async-process exists, please delete it.  
-      (Delete async-process directory in `%USERPROFILE%\.roswell\local-projects\cxxxr`.)
+      (Delete async-process directory in `%USERPROFILE%\.roswell\local-projects\cxxxr`.)**
 
 2. Usage
    - Open 'MSYS2 MinGW 64-bit Shell' from program menu and run the following command.  

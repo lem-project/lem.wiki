@@ -47,7 +47,7 @@
       ~~`ros install cxxxr/async-process`~~  
       **NOTE: Manual installation of async-process is no longer required.  
       If the old version of async-process exists, please delete it.  
-      (Delete async-process directory in `%USERPROFILE%\.roswell\local-projects\cxxxr`.)
+      (Delete async-process directory in `%USERPROFILE%\.roswell\local-projects\cxxxr`.)  
       (You might need to run `ros update quicklisp` before running Lem.)**
 
 2. Usage

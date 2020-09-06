@@ -43,10 +43,11 @@
       ```
       ros install cxxxr/lem
       ```
-   8. Install Utility
-      ```
-      ros install cxxxr/async-process
-      ```
+   8. Install Utility  
+      ~~`ros install cxxxr/async-process`~~  
+      Manual installation of async-process is no longer required.  
+      If the old version of async-process exists, please delete it.  
+      (Delete async-process directory in `%USERPROFILE%\.roswell\local-projects\cxxxr`.)
 
 2. Usage
    - Open 'MSYS2 MinGW 64-bit Shell' from program menu and run the following command.  
@@ -84,4 +85,4 @@
 ![](https://camo.githubusercontent.com/217962b08494e229ef9f04555f83eec3cff4f89f/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f4a675541444937617843382f302e6a7067)
 
 
-(2019-6-5)(2019-12-9)(2020-4-6)
+(2019-6-5)(2019-12-9)(2020-4-6)(2020-9-6)

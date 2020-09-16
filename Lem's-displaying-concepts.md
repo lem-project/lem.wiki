@@ -60,8 +60,8 @@ In this case, `frame` means a display described above.
 
 ## Virtual Frames
 
-Virtual frames are introduced by frame-multiplexer mode ([fm-mode](https://github.com/cxxxr/lem/pull/501)).
-Because, in fm-mode, it is needed that fm-mode stores frames and switching them.
-Virtual frames store multiple frames in it, and modify `lem::*display-frame-map*` when like frame switching.
+Virtual frames are introduced by frame-multiplexer (called "fm-mode" at [this PR](https://github.com/cxxxr/lem/pull/501)).
+Because, in frame-multiplexer, it is needed to store frames and to switch between them.
+One virtual frame store multiple frames in it, and modify `lem::*display-frame-map*` when like frame switching.
 
-Source: `/modes/fm-mode/fm-mode.lisp`
+Source: `/lib/core/frame-multiplexer.lisp`

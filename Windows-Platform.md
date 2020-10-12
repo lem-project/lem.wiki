@@ -27,12 +27,15 @@
       **NOTE: There is a package version problem. Please check  
       https://github.com/cxxxr/lem/issues/454 .**
       
+      **NOTE: On Windows 10, the display corruption of Japanese characters occurs.  
+      Please check https://github.com/cxxxr/lem/issues/531 .**
+      
    5. Install Roswell  
       https://github.com/roswell/roswell/wiki/Installation#windows  
       Add the extracted directory path to the environment variable PATH.  
       
       **NOTE: If 'ros' command is not found in 'MSYS2 MinGW 64-bit Shell',  
-      please check the environment variable MSYS2_PATH_TYPE  
+      please check the environment variable MSYS2_PATH_TYPE . See  
       https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/ .**
       
    6. Setup Roswell
@@ -86,4 +89,4 @@
 ![](https://camo.githubusercontent.com/217962b08494e229ef9f04555f83eec3cff4f89f/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f4a675541444937617843382f302e6a7067)
 
 
-(2019-6-5)(2019-12-9)(2020-4-6)(2020-9-6)
+(2019-6-5)(2019-12-9)(2020-4-6)(2020-9-6)(2020-10-12)

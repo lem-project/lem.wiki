@@ -18,6 +18,9 @@
       **NOTE: There is an input problem. Please check  
       https://github.com/cxxxr/lem/issues/453 .**
       
+      **NOTE: On Windows 10, winpty crashes if resizing screen so that the cursor is hidden.
+      Please check https://github.com/cxxxr/lem/issues/532 .**
+      
    4. Install PDCurses  
       Open 'MSYS2 MinGW 64-bit Shell' from program menu and run the following commands.
       ```

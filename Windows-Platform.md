@@ -78,7 +78,7 @@
 4. Other information
    - (Japanese)
      - https://gist.github.com/Hamayama/deba598ab70f5d5d6952b51f82793473  
-       (Install)
+       (Installation)
      - https://gist.github.com/Hamayama/fc442e71304629527866f7c69c2e9f5e  
        (Windows Terminal)
      - https://gist.github.com/Hamayama/16268a9d607eaebcc56df907eac97cd2  

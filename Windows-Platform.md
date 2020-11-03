@@ -79,6 +79,8 @@
    - (Japanese)
      - https://gist.github.com/Hamayama/deba598ab70f5d5d6952b51f82793473  
        (Installation)
+     - https://gist.github.com/Hamayama/03eb1c2984abc2ddb7a1c04d15e1bd32  
+       (scheme-mode)
      - https://gist.github.com/Hamayama/fc442e71304629527866f7c69c2e9f5e  
        (Windows Terminal)
      - https://gist.github.com/Hamayama/16268a9d607eaebcc56df907eac97cd2  

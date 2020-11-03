@@ -77,9 +77,10 @@
 
 4. Other information
    - (Japanese)
-     - https://gist.github.com/Hamayama/deba598ab70f5d5d6952b51f82793473
-     - https://gist.github.com/Hamayama/16268a9d607eaebcc56df907eac97cd2
-     - https://gist.github.com/Hamayama/12d5e637fc684e1d7e58e96aad5d0728
+     - https://gist.github.com/Hamayama/deba598ab70f5d5d6952b51f82793473 (install)
+     - https://gist.github.com/Hamayama/fc442e71304629527866f7c69c2e9f5e (Windows Terminal)
+     - https://gist.github.com/Hamayama/16268a9d607eaebcc56df907eac97cd2 (ConEmu)
+     - https://gist.github.com/Hamayama/12d5e637fc684e1d7e58e96aad5d0728 (wide characters setting)
 
 
 ## lem-capi
@@ -93,4 +94,4 @@
 
 
 (2019-6-5)(2019-12-9)(2020-4-6)(2020-9-6)(2020-10-12)  
-(2020-10-18)
+(2020-10-18)(2020-11-3)

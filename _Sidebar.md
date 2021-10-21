@@ -6,6 +6,7 @@
 * [[Configuring Lem]]
 * [[Related Projects]]
 * [[Windows Platform]]
+* [[FreeBSD Platform]]
 
 ## For developers
 * [[How to hack on lem itself]]

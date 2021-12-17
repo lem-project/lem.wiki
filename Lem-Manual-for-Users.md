@@ -56,3 +56,7 @@ See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/c
 
 (load-theme "monokai")
 ```
+
+## Example users' init files
+
+- https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862 getting cxxxr/valtan to work along with paredit and the monokai theme 

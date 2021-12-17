@@ -35,3 +35,24 @@ To switch buffers: `C-x b`.
 To run an interactive command: `M-x` (`alt-x`).
 
 See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/cl-cookbook/emacs-ide.html#appendix
+
+## Defining a new color theme (Monokai example)
+
+```lisp
+;; thanks https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862
+(define-color-theme "monokai" ()
+  (foreground "#eeeeee")
+  (background "#262626")
+  (cursor :foreground "#262626" :background "#eeeeee")
+  (syntax-warning-attribute :foreground "#87005f" :background "#262626")
+  (syntax-string-attribute :foreground "#d7d787" :background "#262626")
+  (syntax-comment-attribute :foreground "#666666" :background "#262626")
+  (syntax-keyword-attribute :foreground "#5fd7ff" :background "#262626")
+  (syntax-constant-attribute :foreground "#5fd7ff" :background "#262626")
+  (syntax-function-name-attribute :foreground "#afd700" :background "#262626")
+  (syntax-variable-attribute :foreground nil :background "#262626")
+  (syntax-type-attribu                il :background "#262626")
+  (syntax-builtin-attr End of buffer  d nil :background "#262626"))
+
+(load-theme "monokai")
+```

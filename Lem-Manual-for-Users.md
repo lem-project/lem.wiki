@@ -51,8 +51,8 @@ See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/c
   (syntax-constant-attribute :foreground "#5fd7ff" :background "#262626")
   (syntax-function-name-attribute :foreground "#afd700" :background "#262626")
   (syntax-variable-attribute :foreground nil :background "#262626")
-  (syntax-type-attribu                il :background "#262626")
-  (syntax-builtin-attr End of buffer  d nil :background "#262626"))
+  (syntax-type-attribute :foreground nil :background "#262626")
+  (syntax-builtin-attribute :foreground nil :background "#262626"))
 
 (load-theme "monokai")
 ```

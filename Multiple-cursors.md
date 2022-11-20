@@ -3,9 +3,9 @@
 Multiple cursorsは一つのバッファ上にカーソルを複製し、一度に複数の箇所を同時に編集できるようにします。
 最近ではVSCodeやIntelliJ IDEA, Xcode, Sublime Text等で使える、テキストエディタの一般的な機能として用意されているようです。
 
-https://code.visualstudio.com/docs/editor/codebasics
-https://www.jetbrains.com/help/idea/multicursor.html
-https://sarunw.com/posts/multi-cursor-editing-in-xcode/
+- https://code.visualstudio.com/docs/editor/codebasics
+- https://www.jetbrains.com/help/idea/multicursor.html
+- https://sarunw.com/posts/multi-cursor-editing-in-xcode/
 
 ## 使い方
 - `M-Shift-n (add-cursors-to-next-line)`  

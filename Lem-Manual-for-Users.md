@@ -41,8 +41,8 @@ See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/c
 ```lisp
 ;; thanks https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862
 (define-color-theme "monokai" ()
-  (foreground "#eeeeee")
-  (background "#262626")
+  (:foreground "#eeeeee")
+  (:background "#262626")
   (cursor :foreground "#262626" :background "#eeeeee")
   (syntax-warning-attribute :foreground "#87005f" :background "#262626")
   (syntax-string-attribute :foreground "#d7d787" :background "#262626")

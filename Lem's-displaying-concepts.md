@@ -48,7 +48,7 @@ It is introduced by this pull-request https://github.com/cxxxr/lem/pull/500 .
 
 Note the special variable `lem::*display-frame-map*`.
 This mapping correspond from display-thing (for now, it's `lem:implementation`) to a frame.
-It is for milti frame support in the near future.
+It is for multi frame support in the near future.
 
 Source: `/lib/core/frame.lisp`
 

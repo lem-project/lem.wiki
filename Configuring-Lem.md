@@ -1,3 +1,11 @@
+Lem reads a lisp configuration file at startup:
+
+    $HOME/.lem/init.lisp
+
+# Describe available keybindings
+
+Use `M-x describe-bindings`.
+
 # How to find which keymap is in action and should be modified?
 
 I didn't find. You can do `M-:` and enter `(lem:current-mode-keymap)`, but it does not show in which package this keymap is defined.
@@ -19,6 +27,8 @@ Let's pretend you want to make `C-s C-w` to search a symbol at point. By default
 Use `(lem::change-global-mode <mode>)`.
 
 What is the current mode? `(lem::current-global-mode)`
+
+If you want to start in vi-mode at start-up, add the command to the init file.
 
 # Use shift-TAB in the completion window
 

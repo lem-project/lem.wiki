@@ -50,6 +50,12 @@ $ CL_SOURCE_REGISTRY=$(pwd)// rlwrap sbcl
 [… builds and runs the ncurses frontend …]
 ```
 
+Load the SDL2 frontend:
+
+```lisp
+* (ql:quickload "lem-sdl2")
+```
+
 To build a binary, see the following section.
 
 ## Building lem

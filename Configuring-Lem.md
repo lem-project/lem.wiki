@@ -46,7 +46,7 @@ this allows to go to the previous line:
 
     (define-key completion-mode-keymap "Shift-Tab" 'completion-previous-line)
 
-it is not part of Lem 2.0 but may be added in later releases.
+it is not part of the Lem 2.0 release but it was added right after.
 
 # How to load Quicklisp libraries
 

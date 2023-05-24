@@ -36,6 +36,8 @@ I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can ju
 
 The project's instructions show how to load and run Lem with Roswell. Here's how we can do without, with a regular SBCL REPL and Quicklisp.
 
+This was tested on LinuxMint 20, with SBCL 2.14 from Roswell and a recent enough Roswell Quicklisp dist (`ros update quicklisp`).
+
 Clone the repository with git submodules:
 
     git clone --recursive <url to lem>

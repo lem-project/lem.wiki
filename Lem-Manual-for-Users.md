@@ -36,6 +36,12 @@ To run an interactive command: `M-x` (`alt-x`).
 
 See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/cl-cookbook/emacs-ide.html#appendix
 
+## Working with a language's Language Server Protocol (LSP)
+
+For Go, if you have gopls, it should work without doing anything.
+
+Otherwise, configurations are required.
+
 ## Defining a new color theme (Monokai example)
 
 ```lisp

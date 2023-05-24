@@ -22,6 +22,16 @@ Let's pretend you want to make `C-s C-w` to search a symbol at point. By default
    'lem.isearch:isearch-forward-symbol-at-point)
 ```
 
+To make a key execute more than one actions, create a command with `define-command`. For example:
+
+```lisp
+(define-command test () ()
+  (let ((p (lem:current-point)))
+    (lem:buffer-start p)
+    (lem-vi-mode/commands:vi-mode-move-to-end-of-line)))
+```
+
+
 # Changing between vi-mode and emacs-mode
 
 Use `(lem::change-global-mode <mode>)`.

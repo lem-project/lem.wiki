@@ -19,6 +19,8 @@ The official installation requires:
 
 You can also use Docker: see https://github.com/40ants/lem-docker
 
+Without Roswell, you can pull Lem sources and execute `"(ql:quickload :lem-ncurses)"` then `"(lem:lem)"` to start Lem.
+
 ## Platform
 - Linux
 - MacOS 10.13+ 

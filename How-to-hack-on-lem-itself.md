@@ -34,6 +34,8 @@ I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can ju
 
 ## Loading lem (into your Lisp image)
 
+The project's instructions show how to load and run Lem with Roswell. Here's how we can do without, with a regular SBCL REPL and Quicklisp.
+
 Clone the repository with git submodules:
 
     git clone --recursive <url to lem>
@@ -70,3 +72,5 @@ and optionally
 ```
     make install
 ```
+
+This creates a binary in the `bin/` directory.

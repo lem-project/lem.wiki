@@ -52,7 +52,12 @@ You can watch the screencast on Youtube.
 
 [Screencast](https://youtu.be/YkSJ3p7Z9H0)
 
+# SDL2 version (new in Lem 2.0)
+
+Follow the instructions on the README here: https://github.com/lem-project/lem/blob/master/frontends/sdl2/README.md
+
 # Electron version (Experiment)
+
 Electron version is in the experimental stage.
 
 If you try, please follow below steps.

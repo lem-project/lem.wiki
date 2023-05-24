@@ -13,3 +13,21 @@ Let's pretend you want to make `C-s C-w` to search a symbol at point. By default
    "C-w"
    'lem.isearch:isearch-forward-symbol-at-point)
 ```
+
+# Changing between vi-mode and emacs-mode
+
+Use `(lem::change-global-mode <mode>)`.
+
+What is the current mode? `(lem::current-global-mode)`
+
+# Use shift-TAB in the completion window
+
+this allows to go to the previous line:
+
+    (define-key completion-mode-keymap "Shift-Tab" 'completion-previous-line)
+
+it is not part of Lem 2.0 but may be added in later releases.
+
+# How to load Quicklisp libraries
+
+Do as usual: use `(ql:quickload "library")` in a Lisp REPL, or clone a library that is not available in Quicklisp into your `~/quicklisp/local-projects/` directory.

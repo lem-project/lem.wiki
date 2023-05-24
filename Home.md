@@ -26,7 +26,10 @@ You can also use Docker: see https://github.com/40ants/lem-docker
 - [[Windows|Windows-Platform]]
 
 ## Installation
-Please install roswell at first.
+
+Find Lem 2.0 binaries on the [releases page](https://github.com/lem-project/lem/releases/tag/v2.0.0).
+
+To install from sources, please install roswell at first.
 
 [Roswell Installation Guide](https://github.com/roswell/roswell/wiki/Installation)
 
@@ -54,7 +57,9 @@ You can watch the screencast on Youtube.
 
 # SDL2 version (new in Lem 2.0)
 
-Follow the instructions on the README here: https://github.com/lem-project/lem/blob/master/frontends/sdl2/README.md
+See the Lem 2.0 releases to download binaries.
+
+To install from sources, follow the instructions on the README here: https://github.com/lem-project/lem/blob/master/frontends/sdl2/README.md
 
 # Electron version (Experiment)
 

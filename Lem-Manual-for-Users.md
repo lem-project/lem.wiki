@@ -36,6 +36,28 @@ To run an interactive command: `M-x` (`alt-x`).
 
 See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/cl-cookbook/emacs-ide.html#appendix
 
+### Switching buffers
+
+Use `M-x C-x b`. But not only.
+
+You are presented a "modale" window. Type some text to start narrowing the buffers list matching your entry.
+
+You can also use Space to select/deselect entries, then use a right click to choose an action to apply on the selected buffers. Default actions are to kill the selected buffers, or to save them.
+
+### vi and emacs modes
+
+Use `M-x vi-mode` and `M-x emacs-mode`. 
+
+### Describe keys
+
+To know what function is bound to a key binding, use `M-x describe-key`.
+
+### Describe available bindings
+
+To see the currently available key bindings, use `M-x describe-bindings`.
+
+See also `describe-mode`, to understand in which mode the editor is in the current buffer.
+
 ## Working with a language's Language Server Protocol (LSP)
 
 For Go, if you have gopls, it should work without doing anything.
@@ -43,6 +65,8 @@ For Go, if you have gopls, it should work without doing anything.
 Otherwise, configurations are required.
 
 ## Defining a new color theme (Monokai example)
+
+(if none of the 100 available in Lem 2.0 don't satisfy you)
 
 ```lisp
 ;; thanks https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862

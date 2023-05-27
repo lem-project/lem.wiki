@@ -38,7 +38,7 @@ See this Emacs & Slime cheatsheet to find more: https://lispcookbook.github.io/c
 
 ### Switching buffers
 
-Use `M-x C-x b`. But not only.
+Use `C-x b` (aka `M-x list-buffers`). But don't stop here, it's a rich command.
 
 You are presented a "modale" window. Type some text to start narrowing the buffers list matching your entry.
 

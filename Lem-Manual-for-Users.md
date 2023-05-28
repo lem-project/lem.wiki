@@ -58,6 +58,12 @@ To see the currently available key bindings, use `M-x describe-bindings`.
 
 See also `describe-mode`, to understand in which mode the editor is in the current buffer.
 
+### grep
+
+    M-x grep
+
+this presents the results in a two-panes window. You can edit lines in the results buffer, changes are reflected immediately on the files, and updated on the right side. You can use search and replace `M-x query-replace` in the results buffer.
+
 ## Working with a language's Language Server Protocol (LSP)
 
 For Go, if you have gopls, it should work without doing anything.

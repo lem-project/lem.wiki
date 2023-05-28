@@ -1,24 +1,4 @@
-# Lem Manual for Users (JP)
-
-## 目次
-
-1. lem概要
-
-1. mode
-
-   1. Vi mode
-
-   1. Emacs mode
- 
-1. REPL
-
-1. 補完機能
-
-1. ジャンプ機能
-
-1. キーボードマクロ
-
-# Lem manual (EN)
+# Lem Manual for Users
 
 Lem has Emacs-like keybindings, as well as a vi emulation (`M-x vi-mode`). 
 

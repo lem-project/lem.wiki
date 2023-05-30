@@ -89,6 +89,21 @@ An example JS config for LSP:
 
 For more information: https://github.com/lem-project/lem/pull/647
 
+### Guile
+
+Example config:
+
+```lisp
+;; thks sasanidas
+(setf lem-scheme-mode::*default-port* 4010
+      lem-scheme-mode::*use-scheme-autodoc* :auto
+      lem-scheme-mode::*scheme-swank-server-run-command* 
+      '("guile" "--r7rs"
+        "-l" "lisp/scheme/r7rs-swank/guile-swank.scm" 
+        "-c" "(import (guile-swank)) (start-swank)")
+      lem-scheme-mode::*use-scheme-repl-shortcut* t ) 
+```
+
 ## Writing one's own commands
 
 Use `define-command`:

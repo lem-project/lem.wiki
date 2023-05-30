@@ -89,6 +89,28 @@ An example JS config for LSP:
 
 For more information: https://github.com/lem-project/lem/pull/647
 
+## Writing one's own commands
+
+Use `define-command`:
+
+```lisp
+(in-package :lem)
+(define-command open-init-file () ()
+    ;; @sasanidas
+    (lem:find-file 
+        (merge-pathnames "init.lisp" (lem-home))))
+```
+
+or copy-paste this with `M-:`
+
+```lisp
+(lem:define-command open-init-file () ()
+    (lem:find-file 
+        (merge-pathnames "init.lisp" (lem:lem-home))))
+```
+
+You can now call it with `M-x open-init-file`.
+
 ## Defining a new color theme (Monokai example)
 
 (if none of the 100 available in Lem 2.0 don't satisfy you)
@@ -114,4 +136,5 @@ For more information: https://github.com/lem-project/lem/pull/647
 
 ## Example users' init files
 
+- [@sasanidas](https://gitlab.com/sasanidas/lem-config/-/blob/master/init.lisp)
 - https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862 getting cxxxr/valtan to work along with paredit and the monokai theme 

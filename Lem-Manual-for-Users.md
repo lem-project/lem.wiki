@@ -78,6 +78,12 @@ An example JS config for LSP:
 
 ## Supported languages
 
+To see all supported languages and modes, see the [modes/](https://github.com/lem-project/lem/tree/main/modes) directory.
+
+Languages include: asm, c, css, dart, go, haskell, html, java, js, lisp, nim, ocaml, python, rust, scala, scheme, shell, sql…
+
+Other modes include: asciidoc, dot, json, lsp, makefile, paredit, patch, posix-shell, review, vi, yaml…
+
 ### Python
 
 `python-mode` supports:
@@ -128,6 +134,19 @@ Example config:
         "-l" "lisp/scheme/r7rs-swank/guile-swank.scm" 
         "-c" "(import (guile-swank)) (start-swank)")
       lem-scheme-mode::*use-scheme-repl-shortcut* t ) 
+```
+
+### Rust
+
+- syntax highlighting, go to beginning/end of function, indentation…
+- format buffer (see `*rust-format-buffer*` which defaults to "rustfmt"), format on save hook (see `*rust-format-on-save*` which defaults to `t`)
+- preliminary support for find definition.
+
+Default keys:
+
+```lisp
+(define-key *rust-mode-keymap* "C-c C-f" 'rust-format-buffer)
+(define-key *rust-mode-keymap* "M-C-q" 'indent-exp)
 ```
 
 ## Writing one's own commands

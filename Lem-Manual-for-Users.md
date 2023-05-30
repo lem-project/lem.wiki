@@ -71,6 +71,8 @@ Otherwise, configurations are required.
 - `M-x run-elixir` command
 - `M-x elixir-eval-region`
 
+For more information: https://github.com/lem-project/lem/pull/647
+
 ## Defining a new color theme (Monokai example)
 
 (if none of the 100 available in Lem 2.0 don't satisfy you)

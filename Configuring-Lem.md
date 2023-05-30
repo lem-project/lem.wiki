@@ -2,6 +2,14 @@ Lem reads a lisp configuration file at startup:
 
     $HOME/.lem/init.lisp
 
+You might want to start it with:
+
+```lisp
+(in-package :lem)
+```
+
+so you won't need to prefix all variables and commands.
+
 # Describe available keybindings
 
 Use `M-x describe-bindings`.
@@ -31,10 +39,9 @@ To make a key execute more than one actions, create a command with `define-comma
     (lem-vi-mode/commands:vi-mode-move-to-end-of-line)))
 ```
 
-
 # Changing between vi-mode and emacs-mode
 
-Use `(lem::change-global-mode <mode>)`.
+Use `(lem-vi-mode:vi-mode)` in the init file (or `M-x vi-mode / emacs-mode`).
 
 What is the current mode? `(lem::current-global-mode)`
 

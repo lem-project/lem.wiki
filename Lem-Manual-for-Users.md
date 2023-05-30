@@ -97,6 +97,24 @@ An example JS config for LSP:
 
 For more information: https://github.com/lem-project/lem/pull/647
 
+### Go
+
+- syntax highlighting
+- `M-x go-electric-close`, `gofmt`, `godoc`, `godef-describe`, `goflymake` with inline annotations, `M-x go-remove-notes` to delete the overlays.
+
+This is the default LSP configuration:
+
+```lisp
+;; in modes/go-mode/lsp-config.lisp
+(define-language-spec (go-spec lem-go-mode:go-mode)
+  :language-id "go"
+  :root-uri-patterns '("go.mod")
+  :command (lambda (port) `("gopls" "serve" "-port" ,(princ-to-string port)))
+  :install-command "go install golang.org/x/tools/gopls@latest"
+  :readme-url "https://github.com/golang/tools/tree/master/gopls"
+  :connection-mode :tcp)
+```
+
 ### Guile
 
 Example config:

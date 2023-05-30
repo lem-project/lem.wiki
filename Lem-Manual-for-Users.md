@@ -78,6 +78,14 @@ An example JS config for LSP:
 
 ## Supported languages
 
+### Python
+
+`python-mode` supports:
+
+- syntax highlighting
+- `M-x run-python` command
+- `M-x python-eval-region`
+
 ### Elixir
 
 `elixir-mode` (preliminary work merged on 30th, May 2023) adds:

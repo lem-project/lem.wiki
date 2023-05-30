@@ -60,6 +60,17 @@ For Go, if you have gopls, it should work without doing anything.
 
 Otherwise, configurations are required.
 
+## Supported languages
+
+### Elixir
+
+`elixir-mode` (preliminary work merged on 30th, May 2023) adds:
+
+- syntax highlighting
+- preliminary LSP support
+- `M-x run-elixir` command
+- `M-x elixir-eval-region`
+
 ## Defining a new color theme (Monokai example)
 
 (if none of the 100 available in Lem 2.0 don't satisfy you)

@@ -128,7 +128,7 @@ You can now call it with `M-x open-init-file`.
 
 ## Defining a new color theme (Monokai example)
 
-(if none of the 100 available in Lem 2.0 don't satisfy you)
+(if none of the 100 available in Lem 2.0 don't satisfy you, see `M-x list-color-themes`).
 
 ```lisp
 ;; thanks https://gist.github.com/jason-chandler/6332e3fd753fa87e3b1cd13582df5862

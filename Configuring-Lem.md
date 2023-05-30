@@ -10,6 +10,12 @@ You might want to start it with:
 
 so you won't need to prefix all variables and commands.
 
+When we eval lisp expressions with `M-:`, the default `*package*` is CL-USER. You can change it to Lem's package, so that it's easier to write Lem commands:
+
+```lisp
+(lem-lisp-mode/internal::lisp-set-package "LEM")
+```
+
 # Describe available keybindings
 
 Use `M-x describe-bindings`.

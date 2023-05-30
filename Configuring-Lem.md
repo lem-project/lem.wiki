@@ -45,6 +45,22 @@ Use `(lem-vi-mode:vi-mode)` in the init file (or `M-x vi-mode / emacs-mode`).
 
 What is the current mode? `(lem::current-global-mode)`
 
+## Paredit
+
+```lisp
+(lem-paredit-mode:paredit-mode)
+```
+
+Start Paredit automatically with Lisp files:
+
+```lisp
+;; thks @sasanidas
+(add-hook lem:*find-file-hook*
+          (lambda (buffer)
+            (when (eq (buffer-major-mode buffer) 'lem-lisp-mode:lisp-mode)
+              (change-buffer-mode buffer 'lem-paredit-mode:paredit-mode t))))
+```
+
 If you want to start in vi-mode at start-up, add the command to the init file.
 
 # Use shift-TAB in the completion window

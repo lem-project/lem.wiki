@@ -1,5 +1,7 @@
 The documentation is in progress. You can find a first list of available keys and commands in [default-keybindings.md](https://github.com/lem-project/lem/blob/main/docs/default-keybindings.md).
 
+**NEW!** Lem has a web page, in progress too: https://lem-project.github.io/lem-page/usage/keybindings/
+
 # Lem Manual for Users
 
 Lem has Emacs-like keybindings, as well as a vi emulation (`M-x vi-mode`). 

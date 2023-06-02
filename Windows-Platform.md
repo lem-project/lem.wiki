@@ -1,3 +1,5 @@
+Lem 2.0 ships a binary release for Windows. See: https://github.com/lem-project/lem/releases/tag/v2.0.0
+
 ## lem-pdcurses
 
 ![pdcurses](https://github.com/cxxxr/lem/blob/master/screenshots/pdcurses.png)

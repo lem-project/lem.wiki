@@ -80,3 +80,19 @@ it is not part of the Lem 2.0 release but it was added right after.
 # How to load Quicklisp libraries
 
 Do as usual: use `(ql:quickload "library")` in a Lisp REPL, or clone a library that is not available in Quicklisp into your `~/quicklisp/local-projects/` directory.
+
+# Miscellaneous
+
+## Electric pair
+
+Here's a simple hook that inserts a closing ")" when you write an opening "(":
+
+```lisp
+(defun electric-pair (char)
+  ;; @akasha
+  (when (eq char #\()
+    (insert-character (current-point) #\))
+    (backward-char)))
+
+(add-hook (variable-value 'self-insert-after-hook) 'electric-pair)
+```

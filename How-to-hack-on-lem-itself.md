@@ -76,3 +76,14 @@ and optionally
 ```
 
 This creates a binary in the `bin/` directory.
+
+## Running the tests
+
+Compile and load "lem-tests.asd", then from the editor:
+
+    (rove:run :lem-tests)
+
+and from the terminal:
+
+    ros install cxxxr/sblint fukamachi/rove
+    rove lem-tests.asd

@@ -81,3 +81,13 @@ replウィンドウに切り替えます。
 `C-c C-q (lisp-quickload)`  
 現在のパッケージ名でql:quickloadします。
 主にpackage-inferred-systemを想定しています。
+
+# Paredit
+
+Lem has a built-in Paredit mode:
+
+    M-x paredit-mode
+
+This mode lets you write pairs of delimiters at once, navigate between delimiters, move and delete s-expressions.
+
+[lem-pareto](https://github.com/40ants/lem-pareto) is a user contrib that mimics Lispy-mode.

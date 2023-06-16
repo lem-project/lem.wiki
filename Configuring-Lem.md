@@ -96,3 +96,8 @@ Here's a simple hook that inserts a closing ")" when you write an opening "(":
 
 (add-hook (variable-value 'self-insert-after-hook) 'electric-pair)
 ```
+
+# See also
+
+* https://gitlab.com/sasanidas/lem-config/-/blob/master/init.lisp
+* https://github.com/vindarel/lem-init

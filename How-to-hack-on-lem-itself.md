@@ -1,5 +1,9 @@
 # How to Hack on lem Itself
 
+> **Note**
+>
+> From v2.0.0, Lem uses [Micros](https://github.com/lem-project/micros) instead of Swank
+
 There are two ways to hack/develop lem.(主に二つの方法があります。)
 * Directly modify lem process behavior (エディタに直接変更を反映する)
 * Start Swank on lem and connect from Swank client (other lem process or Emacs Slime) (lem上でサーバを起動し、別のlemやemacsのslimeから接続する)
@@ -18,7 +22,7 @@ The second case, would start by following way:
 ### start Swank Server from lem (lem上でswankサーバを起動)
 ```
 M-x start-lisp-repl
-CL-USER> (swank:create-server :dont-close t)
+CL-USER> (micros:create-server :dont-close t)
 ```
 
 ### Connect From Emacs or Other lem (emacsや別に起動したlemから接続する)

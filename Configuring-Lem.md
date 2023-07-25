@@ -18,7 +18,7 @@ When we eval lisp expressions with `M-:`, the default `*package*` is CL-USER. Yo
 
 # Describe available keybindings
 
-Use `M-x describe-bindings`.
+Use `M-x describe-bindings` or `M-x documentation-describe-bindings`.
 
 # How to find which keymap is in action and should be modified?
 
@@ -95,6 +95,27 @@ Here's a simple hook that inserts a closing ")" when you write an opening "(":
     (backward-char)))
 
 (add-hook (variable-value 'self-insert-after-hook) 'electric-pair)
+```
+
+## Change the modeline colors
+
+If your theme (`M-x load-theme`) doesn't satisfy you, try this:
+
+```lisp
+(define-color-theme "my-theme" (<Inherit your current theme>)
+  (modeline-name-attribute :foreground "...")
+  (inactive-modeline-name-attribute :foreground "...")
+  (modeline-major-mode-attribute :foreground "...")
+  (inactive-modeline-major-mode-attribute :foreground "...")
+  (modeline-minor-modes-attribute :foreground "...")
+  (inactive-modeline-minor-modes-attribute :foreground "...")
+  (modeline-position-attribute :foreground "..." :background "...")
+  (inactive-modeline-position-attribute :foreground "..." :background "...")
+  (modeline-posline-attribute :foreground "..." :background "...")
+  (inactive-modeline-posline-attribute :foreground "..." :background "...")
+  )
+
+(load-theme "my-theme")
 ```
 
 # See also

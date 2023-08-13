@@ -1,5 +1,6 @@
-Lem is inspired by emacs and neovim.  
-We are developing an editor for our daily use from scratch using Common Lisp.  
+Lem is an editor/IDE inspired by [Emacs](https://en.wikipedia.org/wiki/Emacs) and [Neovim](https://neovim.io/).
+
+We are developing Lem for our daily use from scratch using [Common Lisp](https://common-lisp.net/).              
 There are other editors made in Common Lisp, but Lem is very much focused on the practical side of things.
 
 Goals

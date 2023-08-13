@@ -9,6 +9,7 @@ Goals
 - Make it easy for non-heavy users of Common Lisp/Emacs to get started
 - Make it possible to create third-party GUI applications
 - Maintain documentation for beginners, extension developers, and core developers.
+- Support for various languages using Language Server Protocol and treesitter, etc.
 
 Non goals
 - Compatibility with GNU Emacs

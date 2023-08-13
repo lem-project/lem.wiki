@@ -1,5 +1,5 @@
-Lem is inspired by emacs and neovim.
-We are developing an editor for our daily use from scratch using Common Lisp.
+Lem is inspired by emacs and neovim.  
+We are developing an editor for our daily use from scratch using Common Lisp.  
 There are other editors made in Common Lisp, but Lem is very much focused on the practical side of things.
 
 Goals

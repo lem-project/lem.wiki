@@ -64,6 +64,10 @@ Load the SDL2 frontend:
 * (ql:quickload "lem-sdl2")
 ```
 
+You can also add directories to `ql:*local-project-directories*`. Add Lem's project root and its `submodules/` directory. For instance:
+
+    (push (uiop:getcwd) ql:*local-project-directories*)
+
 To build a binary, see the following section.
 
 ## Building lem

@@ -1,40 +1,34 @@
 # How to Hack on lem Itself
 
+## Attaching a Swank client (recommended)
+
 > **Note**
 >
-> From v2.0.0, Lem uses [Micros](https://github.com/lem-project/micros) instead of Swank
+> Starting from v2.0.0, Lem uses [Micros](https://github.com/lem-project/micros) instead of Swank
 
-There are two ways to hack/develop lem.(主に二つの方法があります。)
-* Directly modify lem process behavior (エディタに直接変更を反映する)
-* Start Swank on lem and connect from Swank client (other lem process or Emacs Slime) (lem上でサーバを起動し、別のlemやemacsのslimeから接続する)
-
-In the first case, just open a file and edit. Any evaluated expressions would apply immediately.
-The disadvantage of this choice is the editing process and the editor process are the same process so if you break the process, the editor would be in an unstable state, and you may lose work because of this.
- 
-一つ目の方法はただlemを起動後、ファイルを開き,編集し,式を評価するだけで出来ます。
-今編集に使っているエディタプロセスと反映されるプロセスが同じなので、壊れた場合に影響するプロセスが編集に使っているエディタである点に注意が必要です。
-
-The second case, would start by following way:
-
-二つ目の方法は次のやり方で始められます。
+主に二つの方法があります。一つ目はlem上でサーバを起動し、別のlemやemacsのslimeから接続する。
 プロセスが二つにわかれているのでlemを壊した場合も安全に編集できます。
 
-### start Swank Server from lem (lem上でswankサーバを起動)
-```
-M-x start-lisp-repl
-CL-USER> (micros:create-server :dont-close t)
-```
+The recommended way to hack lem is by attaching a Lisp debugger. With this method, it is safe to break lem because the editing process is separate from the main lem process.
 
-### Connect From Emacs or Other lem (emacsや別に起動したlemから接続する)
-```
-M-x slime-connect
-```
+Start Micros on lem and connect from Micros / Swank client (other lem process or Emacs Slime):
 
-Using this method, it is safe to break lem because the editing process is separate from the main lem process.
+1. Start Micros on the lem process you want to debug (lem上でmicrosサーバを起動)
+    - Open the Lisp REPL: `M-x start-lisp-repl`
+    - Start the Micros client: `CL-USER> (micros:create-server :dont-close t)`
+2. Connect to lem from Emacs or a second lem instance (emacsや別に起動したlemから接続する)
+    - `M-x slime-connect`
 
-#### Notes
+## Modifying lem from inside lem (not recommended)
 
-I (@svetlyak40wt) found, that when you do `M-x start-lisp-repl`, then you can just browse lem's sources, and hit `C-c C-c` on any definition, to change your lem's behaviour. No need to start a Swank server and to connect it from the separate Emacs.
+二つ目の方法はただlemを起動後、ファイルを開き,編集し,式を評価するだけで出来ます。(エディタに直接変更を反映する)
+今編集に使っているエディタプロセスと反映されるプロセスが同じなので、壊れた場合に影響するプロセスが編集に使っているエディタである点に注意が必要です。
+
+You can also use lem to modify itself. All evaluated Lisp expressions are applied immediately.
+
+This method is discouraged because the editor and program are the same process. If you break the process, the editor ends up in and unusable state and your work is lost.
+
+Run `M-x start-lisp-repl`. In a Lisp buffer, `C-c C-c` evaluates the expression under the cursor in the current lem Lisp image.
 
 ## Loading lem (into your Lisp image)
 

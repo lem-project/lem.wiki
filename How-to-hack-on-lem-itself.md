@@ -40,7 +40,9 @@ Clone the repository with git submodules:
 
     git clone --recursive <url to lem>
 
-lem uses an `asd` file for each of its submodules, so you can't compile the main `lem.asd` and `quickload` it. You need to set `CL_SOURCE_REGISTRY=/path/to/lem//` before starting the repl. Two slashes at the end tell ASDF to search `asd` files in subdirectories.
+lem uses an `asd` file for each of its submodules, so you can't compile the main `lem.asd` and `quickload` it. You need to tell your Lisp where to find those .asd files. We have 2 ways:
+
+1. set `CL_SOURCE_REGISTRY=/path/to/lem//` before starting the repl. Two slashes at the end tell ASDF to search `asd` files in subdirectories.
 
 ```
 $ cd lem/
@@ -52,15 +54,23 @@ $ CL_SOURCE_REGISTRY=$(pwd)// rlwrap sbcl
 [… builds and runs the ncurses frontend …]
 ```
 
-Load the SDL2 frontend:
+2. You can also add directories to `asdf:*central-registry*`. Add Lem's project root and all of its `submodules/` subdirectories. For instance:
+
+    (push (uiop:getcwd) ql:*local-project-directories*)
+    (loop for subdir in (uiop:subdirectories "/path/to/lem/submodules/")
+       do (push subdir asdf:*central-registry*))
+
+    ;; and all extensions:
+    (loop for subdir in (uiop:subdirectories "/path/to/lem/extensions/")
+       do (push subdir asdf:*central-registry*))
+
+
+Now you can load the SDL2 frontend:
 
 ```lisp
 * (ql:quickload "lem-sdl2")
 ```
 
-You can also add directories to `ql:*local-project-directories*`. Add Lem's project root and its `submodules/` directory. For instance:
-
-    (push (uiop:getcwd) ql:*local-project-directories*)
 
 To build a binary, see the following section.
 

@@ -56,14 +56,15 @@ $ CL_SOURCE_REGISTRY=$(pwd)// rlwrap sbcl
 
 2. You can also add directories to `asdf:*central-registry*`. Add Lem's project root and all of its `submodules/` subdirectories. For instance:
 
-    (push (uiop:getcwd) ql:*local-project-directories*)
-    (loop for subdir in (uiop:subdirectories "/path/to/lem/submodules/")
-       do (push subdir asdf:*central-registry*))
+```lisp
+(push (uiop:getcwd) ql:*local-project-directories*)
+(loop for subdir in (uiop:subdirectories "/path/to/lem/submodules/")
+      do (push subdir asdf:*central-registry*))
 
-    ;; and all extensions:
-    (loop for subdir in (uiop:subdirectories "/path/to/lem/extensions/")
-       do (push subdir asdf:*central-registry*))
-
+;; and all extensions:
+(loop for subdir in (uiop:subdirectories "/path/to/lem/extensions/")
+      do (push subdir asdf:*central-registry*))
+```
 
 Now you can load the SDL2 frontend:
 

@@ -1,4 +1,6 @@
-Lem 2.0 ships a binary release for Windows. See: https://github.com/lem-project/lem/releases/tag/v2.0.0
+Lem 2.1 ships a binary release for Windows. See: https://github.com/lem-project/lem/releases/tag/v2.1.0
+
+Please see first https://lem-project.github.io/installation/sdl2/linux/
 
 ## lem-pdcurses
 

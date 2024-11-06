@@ -14,10 +14,16 @@ You can skip over writing tidy settings or installing many plugins as you do on 
 
 The official installation requires:
 
-- [roswell](https://github.com/roswell/roswell)
 - ncurses
+- SDL2
 
 You can also use Docker: see https://github.com/40ants/lem-docker
+
+Please first check Lem's website here: https://lem-project.github.io/installation/ncurses/linux/
+
+for MacOS: https://lem-project.github.io/installation/ncurses/macos/
+
+and for Windows: https://lem-project.github.io/installation/ncurses/windows/
 
 
 ## Platform
@@ -29,9 +35,31 @@ You can also use Docker: see https://github.com/40ants/lem-docker
 
 Find Lem 2.0 binaries on the [releases page](https://github.com/lem-project/lem/releases/tag/v2.0.0).
 
-To install from sources, please install roswell at first.
+### Building from sources
 
-[Roswell Installation Guide](https://github.com/roswell/roswell/wiki/Installation)
+Install the dependencies. Those are for a Debian system:
+
+    sudo apt install sbcl curl git
+
+Now run the following script. You should check it ;) It uses sudo to install more dependencies than ncurses.
+
+    curl -L https://lem-project.github.io/linux_installer.sh | bash
+
+Important places from the script installation:
+
+- $HOME/common-lisp/lem (Lem installation location)
+- /usr/local/bin/lem (Lem symlink)
+
+### From a Common Lisp editor
+
+In your editor, you can pull Lem sources, load the lem.asd package definition and execute `"(ql:quickload :lem-ncurses)"` then `"(lem:lem)"` to start Lem.
+
+
+### With Roswell (deprecated)
+
+You can use [roswell](https://github.com/roswell/roswell) to install Lem, but it isn't the primary method anymore, Lem can be installed without it.
+
+See [Roswell Installation Guide](https://github.com/roswell/roswell/wiki/Installation)
 
 After that, please follow the steps bellow.
 
@@ -42,8 +70,6 @@ $ ros install cxxxr/lem
 2. add the PATH in the initialization file(such as ~/.bashrc)
 export PATH=$PATH:~/.roswell/bin
 ```
-
-Without Roswell, you can pull Lem sources and execute `"(ql:quickload :lem-ncurses)"` then `"(lem:lem)"` to start Lem.
 
 ## Usage
 

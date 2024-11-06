@@ -87,22 +87,6 @@ See the Lem 2.0 releases to download binaries.
 
 To install from sources, follow the instructions on the README here: https://github.com/lem-project/lem/blob/master/frontends/sdl2/README.md
 
-# Electron version (Experiment)
-
-Electron version is in the experimental stage.
-
-If you try, please follow below steps.
-
-```
-$ node -v  # check if your nodejs is 8.9.3LTS+.
-v8.9.3
-$ npm -v
-5.5.1
-$ npm install -g cxxxr/lem   # install lem-electron
-$ lem-electron               # Electron version will start
-```
-
-![Electron](https://github.com/cxxxr/lem/blob/master/screenshots/electron.png)　　
 
 ## Notes
 

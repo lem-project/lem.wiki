@@ -33,7 +33,7 @@ and for Windows: https://lem-project.github.io/installation/ncurses/windows/
 
 ## Installation
 
-Find Lem 2.0 binaries on the [releases page](https://github.com/lem-project/lem/releases/tag/v2.0.0).
+Find the latest Lem binaries on the [releases page](https://github.com/lem-project/lem/releases).
 
 ### Building from sources
 
@@ -83,7 +83,7 @@ You can watch the screencast on Youtube.
 
 # SDL2 version (new in Lem 2.0)
 
-See the Lem 2.0 releases to download binaries.
+See the Lem [releases](https://github.com/lem-project/lem/releases) to download binaries.
 
 To install from sources, follow the instructions on the README here: https://github.com/lem-project/lem/blob/master/frontends/sdl2/README.md
 
